@@ -254,7 +254,7 @@ function uid(){return Math.random().toString(36).slice(2,8);}
 function nf(n){return new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(Math.round(n*100)/100);}
 function egp(n){return nf(n)+' ج.م';}
 function pct(n){return Math.round(n*100)+'%';}
-var MSG_AMT='مش قادر أقرا المبلغ ده. اكتبه بالأرقام زي 180 أو ١٨٠.';
+var MSG_AMT='مش قادر أقرا المبلغ ده. اكتبه بالأرقام، مثلاً 180.';
 function showErr(el,msg){if(el){el.textContent=msg;el.hidden=false;}}
 function clearErr(el){if(el){el.hidden=true;}}
 function parseA(s){
